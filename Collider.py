@@ -61,9 +61,7 @@ class Box:
         self.speedx *= -1
         self.speedy *= -1
 
-        return (sx,sy)*-1
-            
-        print("Collision Detected")
+        # return (sx,sy)*-1
 
     #Need to find a way to make it detect it's in the radius of the other object
 
@@ -119,8 +117,11 @@ clock = pygame.time.Clock()
 
 circle1 = Box(random.randint(100,700),random.randint(100,500),random.randint(3,6),random.randint(3,6),25) #xy positions xy speeds and radius
 circle2 = Box(random.randint(100,700),random.randint(100,500),random.randint(3,6),random.randint(3,6),25) #xy positions xy speeds and radius
+circles = []
+for i in range(10):
+    circles.append(Box(random.randint(100,700),random.randint(100,500),random.randint(3,6),random.randint(3,6),25)) #xy positions xy speeds and radius
 
-circles = [circle1,circle2]
+
 barrier = Border()
 running = True
 while running:
