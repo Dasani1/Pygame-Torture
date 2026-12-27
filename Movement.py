@@ -79,7 +79,7 @@ while running:
             Square.status = False
             universal += 1
             print(universal)
-        if keys[pygame.K_s] and (keys[pygame.K_a] or keys[pygame.K_d]):
+        elif keys[pygame.K_s] and (keys[pygame.K_a] or keys[pygame.K_d]):
             Square.status = False
             universal -= 1
             print(universal)
