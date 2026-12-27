@@ -6,7 +6,7 @@ RED = (255, 0, 0)
  
 # initialize pygame
 pygame.init()
-screen_size = (1000, 500)
+screen_size = (1500, 500)
  
 # create a window
 screen = pygame.display.set_mode(screen_size)
@@ -80,8 +80,8 @@ speed1 = 0
 pos1 = 400
 col1 = RED
 
-mass2 = 1
-speed2 = -10
+mass2 = 100
+speed2 = -1
 pos2 = 600
 col2 = WHITE
 

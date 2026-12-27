@@ -32,8 +32,10 @@ class Static: #All of them should have roughly the same stay mechanic so why not
     pass
 class Point:
     def __init__(self,x,y): #Standard constructor
+        #Why can't I delete these two lines of code??
         self.a = x #yo this is kinda stupid
         self.b = y
+        #example 0,0 is center of screen I believe
         x = (sized[0]/2) + (x*(sized[0]/grid/2)) #divide by 2 because we are doing cartesian for some reason
         y = (sized[1]/2) - (y*(sized[1]/grid/2)) 
         self.x = x #Simplifying readability
@@ -154,15 +156,16 @@ while running:
         if event.type == pygame.KEYUP:
             if event.key == pygame.K_m:
                 show = not show 
-        if event.type == pygame.KEYDOWN:
-            if event.key == pygame.K_w:
-                mv.move((0,sized[1]/10))
-            elif event.key == pygame.K_a:
-                mv.move((-sized[0]/10,0))
-            elif event.key == pygame.K_s:
-                mv.move((0,-sized[1]/10))
-            elif event.key == pygame.K_d:
-                mv.move((sized[0]/10,0))
+        #This section below seems stupid to have rn
+        # if event.type == pygame.KEYDOWN:
+        #     if event.key == pygame.K_w:
+        #         mv.move((0,sized[1]/10))
+        #     elif event.key == pygame.K_a:
+        #         mv.move((-sized[0]/10,0))
+        #     elif event.key == pygame.K_s:
+        #         mv.move((0,-sized[1]/10))
+        #     elif event.key == pygame.K_d:
+        #         mv.move((sized[0]/10,0))
 
      
     #clear the screen
