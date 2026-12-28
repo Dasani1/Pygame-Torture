@@ -6,11 +6,14 @@ RED = (255, 0, 0)
  
 # initialize pygame
 pygame.init()
-screen_size = (700, 500)
+x = 700
+y = 500
+size = (x,y)
+screen_size = size
  
 # create a window
 screen = pygame.display.set_mode(screen_size)
-pygame.display.set_caption("pygame Test")
+pygame.display.set_caption("Boilerplate Title")
  
 
 # clock is used to set a max fps
